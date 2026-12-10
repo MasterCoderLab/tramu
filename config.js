@@ -7,6 +7,6 @@ window.TRAMU_CONFIG = {
     eu: { src: 'bideoak/TRAMU_Euskara.mp4', poster: 'bideoak/poster_eu.jpg', srt: 'bideoak/TRAMU_Euskara.srt' },
     es: { src: 'bideoak/TRAMU_Castellano.mp4', poster: 'bideoak/poster_es.jpg', srt: 'bideoak/TRAMU_Castellano.srt' }
   },
-  publicUrl: '',
-  qr: ''
+  publicUrl: 'https://mastercoderlab.github.io/tramu/',
+  qr: 'assets/TRAMU_QR.svg'
 };
