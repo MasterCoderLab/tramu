@@ -311,7 +311,7 @@ function settingsSheet() {
     <div class="h-sec"><h2 style="font-size:15px">${T('Irisgarritasuna', 'Accesibilidad')}</h2></div>
     <div class="card list"><button class="li" role="switch" aria-checked="${!!S.bigText}" data-act="big"><span class="ico sm t-blue">${ic('text')}</span><span class="title grow">${T('Letra handiagoa', 'Letra más grande')}</span><span class="switch"></span></button>
     <button class="li" role="switch" aria-checked="${!!S.reduce}" data-act="reduce"><span class="ico sm t-teal">${ic('wind')}</span><span class="title grow">${T('Mugimendu gutxiago', 'Menos movimiento')}</span><span class="switch"></span></button></div>
-    <div class="stack" style="margin-top:18px"><a class="btn btn-tonal btn-block" href="#/bideoa">${ic('play')}${T('Ikusi bideo promozionala', 'Ver el vídeo promocional')}</a>
+    <div class="stack" style="margin-top:18px"><button class="btn btn-primary btn-block" data-act="share">${ic('share')}${T('Partekatu demoa', 'Compartir la demo')}</button><a class="btn btn-tonal btn-block" href="#/bideoa">${ic('play')}${T('Ikusi bideo promozionala', 'Ver el vídeo promocional')}</a>
     <button class="btn btn-ghost btn-block" data-act="about">${ic('info')}${T('TRAMUri buruz eta gardentasuna', 'Sobre TRAMU y transparencia')}</button>
     <button class="btn btn-ghost btn-block" data-act="reset">${ic('refresh')}${T('Berrezarri demoa', 'Reiniciar la demo')}</button></div>`, () => segThumbs());
 }
@@ -378,5 +378,7 @@ export const moreActions = {
   theme: el => { S.theme = el.dataset.v; save(); applyTheme(); $$('[data-act=theme]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === S.theme)); },
   big: el => { S.bigText = !S.bigText; save(); applyTheme(); el.setAttribute('aria-checked', S.bigText); },
   reduce: el => { S.reduce = !S.reduce; save(); applyTheme(); el.setAttribute('aria-checked', S.reduce); },
+  share: async () => { const url = CFG.publicUrl || location.href.split('#')[0], title = 'TRAMU · ' + T('Tramite guztiak, aplikazio bakarrean', 'Todos los trámites, en una sola aplicación');
+    try { if (navigator.share) { await navigator.share({ title, url }); return; } await navigator.clipboard.writeText(url); toast(T('Esteka kopiatuta', 'Enlace copiado'), 'share'); } catch (e) { if (e?.name !== 'AbortError') toast(url, 'share'); } },
   reset: () => { resetDemo(); closeSheet(); toast(T('Demoa berrezarrita', 'Demo reiniciada'), 'refresh'); go('#/app'); }
 };
