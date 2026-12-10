@@ -1,0 +1,127 @@
+1
+00:00:00,500 --> 00:00:02,090
+Tienes que hacer un trámite.
+
+2
+00:00:02,300 --> 00:00:03,320
+Fácil, ¿no?
+
+3
+00:00:04,100 --> 00:00:05,990
+Pero pronto empiezan los problemas:
+
+4
+00:00:06,030 --> 00:00:07,760
+contraseñas, formularios, citas…
+
+5
+00:00:07,800 --> 00:00:09,220
+y vuelta a empezar.
+
+6
+00:00:11,300 --> 00:00:13,160
+Perdemos tiempo y paciencia.
+
+7
+00:00:14,500 --> 00:00:16,640
+¿Y si todo estuviera en un solo sitio?
+
+8
+00:00:18,600 --> 00:00:19,970
+Nuestra propuesta: TRAMU,
+
+9
+00:00:20,010 --> 00:00:23,130
+el puente entre la ciudadanía y las administraciones.
+
+10
+00:00:24,300 --> 00:00:27,280
+Buscar trabajo, encontrar ayudas, pedir vivienda,
+
+11
+00:00:27,320 --> 00:00:29,590
+coger cita, entender una carta…
+
+12
+00:00:30,200 --> 00:00:31,820
+Todo, en un solo lugar.
+
+13
+00:00:32,800 --> 00:00:35,500
+Dirías con tus palabras lo que necesitas.
+
+14
+00:00:36,600 --> 00:00:38,640
+Y TRAMU te diría qué trámite hacer,
+
+15
+00:00:39,550 --> 00:00:41,080
+qué documentos preparar
+
+16
+00:00:41,250 --> 00:00:43,110
+y cuál es el siguiente paso.
+
+17
+00:00:44,800 --> 00:00:45,880
+¿Una carta difícil?
+
+18
+00:00:45,920 --> 00:00:49,450
+La inteligencia artificial te la explicaría con palabras sencillas:
+
+19
+00:00:49,490 --> 00:00:51,730
+qué dice, qué hacer y hasta cuándo.
+
+20
+00:00:53,200 --> 00:00:55,140
+Tus datos, siempre en tus manos.
+
+21
+00:00:55,180 --> 00:00:57,630
+Sin tu permiso no se enviaría nada.
+
+22
+00:00:59,200 --> 00:01:01,620
+¿El objetivo? No dejar a nadie atrás:
+
+23
+00:01:01,660 --> 00:01:04,500
+ni a jóvenes, ni a mayores, ni a familias.
+
+24
+00:01:04,700 --> 00:01:06,580
+Ahorrar tiempo, reducir errores,
+
+25
+00:01:06,620 --> 00:01:08,560
+encontrar trabajo y ayudas.
+
+26
+00:01:10,200 --> 00:01:12,630
+Menos papel y menos desplazamientos.
+
+27
+00:01:13,700 --> 00:01:15,450
+Y para las administraciones,
+
+28
+00:01:15,490 --> 00:01:18,680
+menos consultas y solicitudes mejor preparadas.
+
+29
+00:01:19,400 --> 00:01:20,720
+Hoy, una idea.
+
+30
+00:01:21,250 --> 00:01:23,190
+Mañana, el puente de todos.
+
+31
+00:01:24,900 --> 00:01:25,340
+TRAMU.
+
+32
+00:01:25,380 --> 00:01:28,130
+Todos los trámites, en una sola aplicación.

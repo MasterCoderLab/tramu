@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="eu" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TRAMU · Tramite guztiak, aplikazio bakarrean</title>
+<meta name="description" content="TRAMU: herritarren eta administrazioen arteko zubia. Proiektu kontzeptualaren prototipo interaktiboa · Prototipo interactivo de un proyecto conceptual.">
+<meta name="theme-color" content="#F4F7FB" id="themeColor">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="TRAMU · Prototipo interaktiboa / Prototipo interactivo">
+<meta property="og:description" content="Tramite guztiak, aplikazio bakarrean · Todos los trámites, en una sola aplicación">
+<meta property="og:image" content="bideoak/poster_eu.jpg">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tramu.css">
+<script>
+  /* Tema e idioma antes de pintar: sin parpadeos */
+  (function(){try{var s=JSON.parse(localStorage.getItem('tramu-demo-v1')||'{}'),q=new URLSearchParams(location.search),
+  th=s.theme||'system',d=th==='dark'||(th==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme=d?'dark':'light';var l=q.get('lang')||s.lang;if(l==='es'||l==='eu')document.documentElement.lang=l;
+  if(s.bigText)document.documentElement.classList.add('big-text');}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Joan edukira / Ir al contenido</a>
+<div id="root" aria-live="off"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="sheetLayer"></div>
+<noscript><div style="padding:24px;font-family:sans-serif">TRAMU: JavaScript behar da / Se necesita JavaScript.</div></noscript>
+<script src="config.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
